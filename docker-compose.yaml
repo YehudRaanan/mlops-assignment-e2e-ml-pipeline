@@ -1,0 +1,37 @@
+services:
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.17.2
+    command: >
+      mlflow server --host 0.0.0.0 --port 5000
+      --backend-store-uri sqlite:////mlflow/mlflow.db
+      --default-artifact-root /mlflow/artifacts
+    ports:
+      - "5000:5000"
+    volumes:
+      - mlflow-data:/mlflow
+
+  airflow:
+    image: apache/airflow:3.0.2-python3.12
+    depends_on:
+      - mlflow
+    environment:
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/airflow.db
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      UV_BIN: /home/airflow/.local/bin/uv
+      _PIP_ADDITIONAL_REQUIREMENTS: "mini-swe-agent>=2.4.1 swebench>=4.1.0 apache-airflow-providers-docker"
+    command: >
+      bash -lc "pip install uv && airflow standalone"
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./pipeline:/opt/airflow/pipeline
+      - ./runs:/opt/airflow/runs
+      - ./.env:/opt/airflow/.env:ro
+      - /var/run/docker.sock:/var/run/docker.sock
+
+volumes:
+  mlflow-data:

@@ -2,9 +2,11 @@ __pycache__
 .ruff_cache
 .venv
 .env
+desktop.ini
 
 /trajectories/
 /trajectory.json
+/runs/
 
 /logs/
 
