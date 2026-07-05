@@ -1,0 +1,13 @@
+{
+  "run_id": "run-20260705T091735Z",
+  "split": "test",
+  "subset": "verified",
+  "workers": 1,
+  "model": "nebius/moonshotai/Kimi-K2.6",
+  "task_slice": "0:1",
+  "cost_limit": 0.5,
+  "step_limit": 50,
+  "dry_run": false,
+  "artifact_bucket": "family-album-yupale-mlops-ex3-artifacts",
+  "created_at": "2026-07-05T09:17:35.716109+00:00"
+}

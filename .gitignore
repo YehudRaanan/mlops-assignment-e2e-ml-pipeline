@@ -6,7 +6,8 @@ desktop.ini
 
 /trajectories/
 /trajectory.json
-/runs/
+/runs/*
+!/runs/run-20260705T091735Z/
 
 /logs/
 

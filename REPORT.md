@@ -54,6 +54,8 @@ The same run folder is uploaded to:
 gs://family-album-yupale-mlops-ex3-artifacts/runs/<run-id>
 ```
 
+A complete sample run folder is committed at `runs/run-20260705T091735Z/` (the successful real run) so the artifact structure can be inspected without GCS access.
+
 ## Completed Runs
 
 Dry-run verification:

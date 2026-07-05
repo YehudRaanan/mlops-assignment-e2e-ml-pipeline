@@ -1,0 +1,7 @@
+2026-07-05 09:17:40,485 - minisweagent - INFO - Loading dataset princeton-nlp/SWE-Bench_Verified, split test...
+2026-07-05 09:17:41,544 - minisweagent - INFO - Instance slice: 500 -> 1 instances
+2026-07-05 09:17:41,546 - minisweagent - INFO - Running on 1 instances...
+2026-07-05 09:17:41,547 - minisweagent - INFO - Building agent config from specs: ['/home/User/mlops-ex3/mini-swe-agent/src/minisweagent/config/benchmarks/swebench.yaml', 'agent.cost_limit=0.5', 'agent.step_limit=50']
+2026-07-05 09:17:43,712 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-7521e665 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-12907:latest sleep 2h
+2026-07-05 09:17:43,974 - minisweagent.environment - INFO - Started container minisweagent-7521e665 with ID 85aa32c9dee00a2a6d05092eb59634fd8dbba524758d20021781478b968b0506
+2026-07-05 09:19:33,988 - minisweagent - INFO - Saved trajectory to '/home/User/mlops-ex3/mlops-assignment-e2e-ml-pipeline/runs/run-20260705T091735Z/run-agent/trajectories/astropy__astropy-12907/astropy__astropy-12907.traj.json'

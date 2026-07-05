@@ -1,0 +1,13 @@
+{
+  "run_id": "run-20260705T091735Z",
+  "config": "config.json",
+  "run_agent_dir": "run-agent",
+  "run_eval_dir": "run-eval",
+  "predictions": "run-agent/preds.json",
+  "trajectories_dir": "run-agent/trajectories",
+  "eval_logs_dir": "run-eval/logs",
+  "eval_report": "run-eval/reports/report.json",
+  "metrics": "metrics.json",
+  "mlflow_experiment": "coding-agent-evals",
+  "artifact_uri": "gs://family-album-yupale-mlops-ex3-artifacts/runs/run-20260705T091735Z"
+}
